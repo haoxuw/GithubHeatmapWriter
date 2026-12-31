@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "github-heatmap-writer"
+version = "1.0.0"
+description = "Write text on a GitHub contribution graph with backdated empty commits"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+keywords = ["github", "contribution-graph", "heatmap", "pixel-art", "git"]
+
+[project.scripts]
+heatmap = "heatmap.__main__:main"
+
+[tool.setuptools]
+packages = ["heatmap"]
